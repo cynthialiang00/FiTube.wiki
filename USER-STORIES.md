@@ -47,30 +47,25 @@
 
 ### View Videos
 * As a logged in _or_ logged out user, I can view a home page of everyone's videos, as well as view a specific video and its details
-    * When I'm on the `/` page: I can see links to every video with their thumbnail, title, creator, views, and timestamp of creation
-    * When I'm on the `/videos/:videoId` page: I can see the specific video, title, views, creation date, description, likes/dislikes of the video
+    * When I'm on the `/` page: I can see links to every video with their thumbnail, title, creator and timestamp of creation
+    * When I'm on the `/videos/:videoId` page: I can see the specific video, title, creation date, description, of the video
         * I can watch the video through a video player and play, pause on demand
         * I can see other videos on the right side of the page in the same format as the home page
 
 
 ### Edit Videos
 * As a logged in user, I can edit my videos
-    * When I'm on the `/manage` page I can see all my videos with their thumbnail, title, description, views, number of comments, and likes/dislikes
+    * When I'm on the `/manage` page I can see all my videos with their thumbnail, title, description, and number of comments
         * When I click on the video I am directed to a `/manage/:videoId` page where I can edit the details of my video
 * I cannot manage or edit any other user's videos
 
 ### Delete Videos
 * As a logged in user, I can delete my videos
-    * When I'm on the `/manage` page I can see all my videos with their thumbnail, title, description, views, number of comments, and likes/dislikes
+    * When I'm on the `/manage` page I can see all my videos with their thumbnail, title, description, and number of comments
         * When I click on the "Delete forever" button next to the video I want to delete I can delete my video
         * A modal will pop up with confirmation that I want to delete that video
 
-### Video Likes/Dislikes
-* As a logged in _or_ logged out user, I can see how many likes/dislikes are associated with a video
 
-* As a logged in user, I can add to (only 1 of) the likes/dislikes of a video not my own
-
-* As a logged in user, I can delete to (only 1 of) the likes/dislikes of a video not my own
 
 ## FiTube: Comments
 
