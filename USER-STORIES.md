@@ -92,10 +92,3 @@
 ### Delete Videos
 * As a logged in user, I can delete my comments
     * When I'm on the `/videos/:videoId` page: I can delete my comments
-
-### Comment Likes/Dislikes
-* As a logged in _or_ logged out user, I can see how many likes/dislikes are associated with a comment
-
-* As a logged in user, I can add to (only 1 of) the likes/dislikes of a comment not my own
-
-* As a logged in user, I can delete to (only 1 of) the likes/dislikes of a comment not my own
