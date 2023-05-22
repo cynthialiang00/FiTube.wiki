@@ -32,10 +32,8 @@
 * Everyone can see how many likes/dislikes are associated with a comment
 * Logged in users can add/remove likes/dislikes to comments not their own
 ## FUTURE FEATURES
-## 5. Channels
-## 6. Subscribers
-## 7. Playlists
+## 5. Channels/Subscribers
+## 6. Playlists
 ## Bonus: Search Feature
-## Bonus: Recommended Section + Algorithm 
 
 
